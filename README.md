@@ -228,6 +228,6 @@ Try a bunch of these cool priveleges, see what they all do.
 * android.permission.VR
 * android.permission.INSTALL_PACKAGES
 
+## Makefile Targets
 
-
-
+In addition to build/deploy targets, `Makefile` defines `testsdk` and `folders` helper targets.
